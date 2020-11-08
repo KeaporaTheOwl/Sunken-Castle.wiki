@@ -6,4 +6,4 @@ I plan on this map featuring seven areas:
 * Castle Halls: Two combat encounters, introduce Melee enemies.
 * Castle Tower: Tight quarters, two encounters with Melee enemies. The player grabs the gold key en route.
 * Dungeon: The door is locked by the gold key. Door closes behind player (one way), introduce Heavy enemy, tight quarters, the exit is locked by a button in the room.
-* Crypt: One combat encounter with Heavy and Ranged enemies. Hidden button opens the exit gate.
+* Crypt: One combat encounter with Heavy and Ranged enemies. A hidden button opens the exit gate.
