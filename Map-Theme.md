@@ -4,4 +4,4 @@ For this map, I wanted to stray away from Quake's first episode's high tech mili
 
 ![Castle Naerytar](https://static.wikia.nocookie.net/forgottenrealms/images/8/81/Castle_Naeytar-5e.jpg/revision/latest?cb=20191130225942)
 
-(Image courtesy of the Forgotten Realms Wiki)
+(Image courtesy of the [Forgotten Realms Wiki](https://forgottenrealms.fandom.com/wiki/Castle_Naerytar))
