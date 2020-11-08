@@ -1,4 +1,4 @@
-For this map, I will be using the following Quake monsters to fit into certain enemy archetypes:
+For this map, I plan on using the following Quake monsters to fit into certain enemy archetypes:
 
 * Ranged enemies: "Scrag" ID: monster_wizard
 * Melee enemies: "Knight" ID: monster_knight
