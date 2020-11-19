@@ -4,7 +4,8 @@
 ## Walkthrough
 1. The player enters Area #2 from the starting area. This room is free of enemies. 
 
-1. Rounding the corner, they can see a large gate ahead of them that leads to Area #3, though it is covered in metal bars. Four swarmer enemies (zombies) stand at the end of the entry tunnel and approach the player as they make their way into the room. Two ranged enemies (scrags) attack when they cross the threshold. 
+1. Rounding the corner, they can see a large gate ahead of them that leads to Area #3, though it is covered in metal bars. Four swarmer enemies (zombies) stand at the end of the entry tunnel and approach the player as they make their way into the room. Two ranged enemies (scrags) attack when they cross the threshold.
+
     1. 2.5. Should they explore the room, the player will discover that a section of the floor is missing. Swimming down the hole, the player finds a secret area that contains a few pickups. A teleporter stands in the secret room that teleports the player back to the main room. 
 
 1. The player enters a small tunnel to the west side of the room, which leads to a set of stairs. A group of four swarmer enemies (zombies) await at the top, guarding a floor switch.  
