@@ -1,4 +1,5 @@
-https://youtu.be/9YNXwKJ5rbA
+[![image_2020-11-27_151951](https://user-images.githubusercontent.com/56273951/100485046-49835880-30c4-11eb-97cc-3fa53875a380.png)](https://youtu.be/9YNXwKJ5rbA)
+[Link to the metric's video for the Sunken Castle.](https://youtu.be/9YNXwKJ5rbA)
 
 1. **How many Quake units tall and wide is your player?** The player is 32 Quake units wide and 56 Quake units tall.
 1. **How many Quake units for your narrowest path you want to use?** The narrowest path would be 128 to 160 Quake units wide.
