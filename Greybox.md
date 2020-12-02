@@ -1,4 +1,6 @@
-https://youtu.be/IXok3gZ4_MU
+[![Greybox Thumbnail](https://user-images.githubusercontent.com/56273951/100943113-373d5c00-34c2-11eb-957b-9650581e337d.png)](https://youtu.be/IXok3gZ4_MU)
+
+[Link to the greybox walkthrough video.](https://youtu.be/IXok3gZ4_MU)
 
 In the above video, I show a walkthrough of the Sunken Castle's greybox and explain some of my design decisions.
 
