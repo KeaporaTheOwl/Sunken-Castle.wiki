@@ -1,3 +1,6 @@
+[![Thumbnail](https://user-images.githubusercontent.com/56273951/101681390-b0d7cb80-3a27-11eb-8ae4-8c578f312f05.png)](https://youtu.be/e9fV4Laz3HQ)
+[Link to the video walkthrough of the greybox's gameplay.](https://youtu.be/e9fV4Laz3HQ)
+
 In adding the gameplay elements to the map, I spent a bit of time tweaking how many enemies would be proper for each encounter, especially when the player first fights each enemy type. At first, I placed a rough estimate of enemies from what I'm familiar with in the original Quake's campaign, where then I would compile the map and play through it, using my observations as a means to add or remove from each encounter as I had to. Of course, I plan on having others playtest the level, but for now I would make the attempt to create a good balance of difficulty that would only need minor tweaks rather than a complete overhaul.
 
 Pickups, whether weapons, armor, or ammunition, were placed in areas I had deemed suitable. For most of the armor, the grenade launcher, the super shotgun, and extra rocket ammo, the player would have to search the whole map, including finding the secret area in the caves and exploring the entire sewer loop. The nailgun, health kits, and shotgun shells were placed in obvious locations, allowing the player to easily obtain a secondary weapon and stay healthy.
