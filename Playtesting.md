@@ -12,3 +12,15 @@ Now that the map has reached a sufficient level of development to be playable, I
 * Maybe add some more health pickups, especially early. I'll see how this one fares after the adjustments to enemies are made.
 
 These changes should improve the ratings of the layout and pacing categories, which are the lowest of the four responses.
+
+# Playtest #2 - 12-17-2020
+
+![image](https://user-images.githubusercontent.com/56273951/102697380-0ddb3a80-41fb-11eb-9f43-40ce2b963eef.png)
+![image](https://user-images.githubusercontent.com/56273951/102697396-23e8fb00-41fb-11eb-9219-a84b850ad025.png)
+
+**Summary and Takeaways:**
+
+* In comparison to last week's playtest, the ratings on each section of my playtesting form increased. The map's layout score increased from a six to a nine, pacing from six and two-thirds to nine, immersion from seven and one-third to nine, and engagement from three and two-thirds to a full five out of five.
+* In watching the players, they definitely seemed to have a much easier time with the level, coupled with more enjoyment. A few deaths happened, though each of them acknowledged that it was their own fault as opposed to the level. The change of putting the grenade launcher in the first room and delaying the spawn of the scrags proved beneficial, as players were able to both be introduced to the scrags without the zombies draining their health, while also not placing too much of a challenge in the first room. This is good for me to hear, as I wanted to see if the scrag change made enough of a difference that I would not have to overhaul the encounters.
+* One playtester was consistent with the last session and was glad to report that the grenade launcher was an excellent change.
+* None of the playtesters had much feedback on how to change the level outside of a report that a second secret could be added into the level, as there might not be enough exploration. I will consider this in the final iteration, even if it is as simple as a secret wall.
